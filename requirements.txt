@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+duckduckgo-search
+trafilatura
+python-dotenv
+aiohttp
+lxml_html_clean
